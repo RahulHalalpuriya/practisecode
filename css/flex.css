@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#navbar {
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#navbar a {
+    padding: 5px;
+    color: white;
+    text-decoration: none;
+
+}
+
+#imagecontainer {
+    border: 2px solid red;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    height: 100px;
+
+    /* 
+    margin-left:5px;
+    width: 100px;
+    height: 120px; 
+    background-image: url(images/rahul2.jpeg);
+    background-size: cover; */
+}
+
+section {
+    margin-top: 5px;
+    border: 2px solid black;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.box {
+    border: 2px solid black;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#first {
+    background-color: cyan;
+}
+
+#second {
+    background-color: lightgreen;
+    flex-grow: 2;
+    flex-shrink: 1;
+}
+
+#third {
+    background-color: lightcoral;
+}
+
+#mediabox {
+    margin-left:5px;
+    height: 100px;
+    width: 100px;
+    background-color: lightblue;
+    border: 1px solid grey;
+    @media(min-width: 300px ) and (max-width: 400px) {
+        background-color: red;
+    }
+
+    @media (min-width: 400px) {
+        background-color: blue;
+    }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // object
+    let car1 = {
+      company: 'maruti',
+      item: 'fronx',
+      price: 2000,
+      'delivery-time': 'after two days',
+    };
+    // object reference
+    let copyCar = car1;
+    console.log(car1);
+    copyCar.price = 3000;   //update price
+    console.log(car1.price);
+    copyCar.company = 'TATA';  //update company
+    console.log(car1.company);
+    console.log(car1['delivery-time']);
+
+    //destructure
+    let obj = {
+      message: 'goodjob',
+      status: 'complere',
+    }
+    let { message, status } = obj;
+    console.log(message);
+    console.log(status);
+
+    let car2 = {
+      company: 'maruti',
+      item: 'fronx',
+      price: 2000,
+      'delivery-time': 'after two days',
+    }
+    let car3= {
+      company: 'maruti',
+      item: 'fronx',
+      price: 2000,
+      'delivery-time': 'after two days',
+    }
+
+
+    //check car(varient)are same or not
+    function isIdenticalvarient(car1, car2) {
+      // parameter check
+      if (typeof car1 !== 'object' || typeof car2 !== 'object') {
+        console.warn('parameter passed was not an object');
+        return false;
+      }
+      if (car1 == car2) {
+        return true;
+      }
+      if (car1.company === car2.company &&
+        car1.item === car2.item &&
+        car1.price === car2.price) {
+        return true;
+      } else {
+        return false;
+      }
+    }
+    console.log(isIdenticalvarient(car1, ""));
+    console.log(isIdenticalvarient(car1, car1));
+    console.log(isIdenticalvarient(car1, car2));
+    console.log(isIdenticalvarient(car2, car3));
+
+    
+  </script>
+</body>
+
+</html>

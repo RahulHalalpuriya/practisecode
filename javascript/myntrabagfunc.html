@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bag Function Try</title>
+
+  <!-- styling -->
+  <style>
+    .bag_button {
+      background-color: rgb(105, 207, 105);
+      border-radius: 12px;
+      border: none;
+      padding: 4px 4px 4px 4px;
+    }
+    .wishlist_button {
+      border-radius: 12px;
+      padding: 7px 10px;
+      border: 2px solid black;
+      text-transform: uppercase;
+    }
+  </style>
+
+</head>
+
+<body>
+  <button class="bag_button" onclick="cartQuantity ++ ; 
+  document.querySelector('#cart_summary').innerText = `your bag has ${cartQuantity} item`;"> Add to Bag
+  </button>
+  <button class="wishlist_button" onclick="cartQuantity -- ; 
+  document.querySelector('#cart_summary').innerText = `your bag has ${cartQuantity} item`;">Move to wishlist</button>
+  <button class="bag_button" onclick="cartQuantity += 2 ; 
+  document.querySelector('#cart_summary').innerText = `your bag has ${cartQuantity} item`;">Add 1+1 sale item</button>
+  <h3 id="cart_summary"></h3>
+
+  <!-- script -->
+  <script>
+    let cartQuantity = 0;
+    document.querySelector('#cart_summary').innerText = `your bag has ${cartQuantity} item`;
+  </script>
+
+</body>
+
+</html>
